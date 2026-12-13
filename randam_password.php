@@ -50,6 +50,7 @@ function calculateProbability(int $chars, int $length, int $quantity) {
 	return ($chars ** $length) ** $quantity;
 }
 
+$passwords = [];
 if (isset($_POST['types'], $_POST['length'])) {
 	$chars = addChars($_POST['types']);
 	for ($i = 1; $i <= $_POST['quantity']; $i++) {
